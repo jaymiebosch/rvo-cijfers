@@ -1,27 +1,27 @@
 {
   "peildatum": {
-    "maand": "oktober",
+    "maand": "november",
     "jaar": 2026,
-    "label": "oktober 2026",
-    "code": "m10y2026"
+    "label": "november 2026",
+    "code": "m11y2026"
   },
   "wagenpark": {
     "personenautos": {
-      "aantal": 807647,
-      "aandeel": 8.6,
-      "totaalWagenpark": 9399894
+      "aantal": 826514,
+      "aandeel": 8.8,
+      "totaalWagenpark": 9405820
     },
     "lichteBedrijfsvoertuigen": {
-      "aantal": 70933,
-      "aandeel": 6.7,
-      "totaalWagenpark": 1055243
+      "aantal": 74066,
+      "aandeel": 7,
+      "totaalWagenpark": 1053561
     },
     "zwareBedrijfsvoertuigen": {
-      "aantal": 3405,
-      "aandeel": 2.1,
-      "totaalWagenpark": 164418
+      "aantal": 3544,
+      "aandeel": 2.2,
+      "totaalWagenpark": 164298
     }
   },
   "bron": "https://duurzamevoertuigen.databank.nl/mosaic/nl-nl/elektrisch-vervoer",
-  "bijgewerkt": "2026-11-11T12:40:51.760Z"
+  "bijgewerkt": "2026-12-22T12:37:39.968Z"
 }
